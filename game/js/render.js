@@ -1,5 +1,4 @@
 'use strict';
-// Blur DS fan remake — canvas renderer (top-down circuit view).
 const RENDER = (() => {
   function drawTrack(ctx, s) {
     const tr = s.track;
@@ -169,9 +168,9 @@ const RENDER = (() => {
     if (s.phase === 'title') {
       ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.fillRect(0, 0, vw, vh);
       ctx.fillStyle = '#ffd977'; ctx.font = 'bold 40px monospace';
-      ctx.fillText('BLUR DS', vw / 2, vh / 2 - 80);
+      ctx.fillText('POCKET POWERUP RACER', vw / 2, vh / 2 - 80);
       ctx.fillStyle = '#9fc'; ctx.font = '16px monospace';
-      ctx.fillText('fan tribute — vehicular combat racing', vw / 2, vh / 2 - 50);
+      ctx.fillText('Unofficial fan game', vw / 2, vh / 2 - 50);
       ctx.fillText('arrows/drive · collect powerups · wreck the field · win fans', vw / 2, vh / 2 - 10);
       ctx.fillText('ENTER — event select', vw / 2, vh / 2 + 40);
     } else if (s.phase === 'events') {

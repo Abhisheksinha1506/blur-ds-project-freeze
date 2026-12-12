@@ -1,6 +1,4 @@
 'use strict';
-// Blur DS fan remake — sim core (GF_SIM.step, dt seconds).
-// Top-down circuit racer with vehicular combat per the GDD:
 // 8 powerups (Nitro/Barge/Shunt/Shock/Mine/Bolt/Repair/Shield),
 // health bars, wrecks, fans awards, laps, AI field.
 const SIM = (() => {

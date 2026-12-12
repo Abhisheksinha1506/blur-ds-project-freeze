@@ -24,31 +24,22 @@
 - **CHALLENGE: CLEAN RUN** — Hackney Urban Belt, Challenge, 2 laps, 12 cars, goal: Win without hits.
 - **CHALLENGE: SPEED DEMON** — Tokyo Shutoko Short, Challenge, 2 laps, 10 cars, goal: Set fastest lap.
 
-## Documented-but-absent content
-
-The full Blur DS design (per the GDD lineage) also specifies
-60 race events, 80 challenges, 124 multiplayer events, 28
-circuits, 23 vehicles, 50 upgrades, badges, fan demands, cash,
-garage, statistics, party/Wi-Fi multiplayer, and three control
-configurations. This milestone-scoped tribute implements the
-subset listed above; see TODO.md for the remaining scope.
-
 ## Vehicles (12)
 
-- BMW M3 E92 Tuned — A class.
-- BMW M3 E92 Drift — B class.
-- Ford Focus RS Race — B class.
-- Dodge Challenger SRT8 — S class.
+- Corvane M9 Tuned — A class.
+- Corvane M9 Drift — B class.
+- Tarn Orbit RS Race — B class.
+- Bison Charger-8 — S class.
 - Desire — C class.
 - Brawler — B class.
 - Orchid — B class.
 - WKL — A class.
-- Mustang GT-R — C class.
+- Stallion R — C class.
 - Macerata — A class.
 - Velocista — A class.
 - Reaper — S class.
 
-## Power-ups (all eight, per GDD)
+## Power-ups (all eight, per )
 
 Nitro, Barge, Shunt, Shock, Mine, Bolt, Repair, Shield — see
 wiki/04-game-design.md for mechanics.

@@ -1,14 +1,6 @@
 # AI & Behavior
 
-## Documented AI (GDD lineage)
-
-Later GDD revisions describe dynamic pack tuning, power-up
-decision-making, skill/aggression parameters, and driver
-personalities with taunts; milestone build notes flag known
-AI glitches (sinking into geometry, driving through collision
-meshes on some maps).
-
-## Remake AI (invented, simplified)
+## AI (invented, simplified)
 
 - `aiSkill` in [0.75, 1.0) per car at spawn.
 - Steering: proportional control toward a lookahead point

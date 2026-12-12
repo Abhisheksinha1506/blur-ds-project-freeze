@@ -1,5 +1,4 @@
 'use strict';
-// Blur DS fan remake — Blur DS — Project Freeze milestone scope.
 const DATA = {
   "powerups": {
     "Nitro": {
@@ -63,22 +62,22 @@ const DATA = {
   },
   "cars": [
     {
-      "name": "BMW M3 E92 Tuned",
+      "name": "Corvane M9 Tuned",
       "cls": "A",
       "color": "#3366cc"
     },
     {
-      "name": "BMW M3 E92 Drift",
+      "name": "Corvane M9 Drift",
       "cls": "B",
       "color": "#cc3333"
     },
     {
-      "name": "Ford Focus RS Race",
+      "name": "Tarn Orbit RS Race",
       "cls": "B",
       "color": "#44aa55"
     },
     {
-      "name": "Dodge Challenger SRT8",
+      "name": "Bison Charger-8",
       "cls": "S",
       "color": "#ddaa22"
     },
@@ -103,7 +102,7 @@ const DATA = {
       "color": "#55ff88"
     },
     {
-      "name": "Mustang GT-R",
+      "name": "Stallion R",
       "cls": "C",
       "color": "#cc3333"
     },

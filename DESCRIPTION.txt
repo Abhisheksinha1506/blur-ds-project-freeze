@@ -1,1 +1,1 @@
-Fan tribute to Blur DS (the project-freeze documentation set) — 21 events, 17 circuits, 12 vehicles, 8 powerups, top-down canvas racer.
+Top-down combat racer with eight power-ups. Final set: 21 events, 17 circuits and 12 cars.

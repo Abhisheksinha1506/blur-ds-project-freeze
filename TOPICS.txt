@@ -1,1 +1,8 @@
-racing,kart,fan-remake,browser-game,nintendo-ds,vehicular-combat,2009
+2009
+browser-game
+kart
+racing
+vehicular-combat
+fan-game
+html5-canvas
+javascript

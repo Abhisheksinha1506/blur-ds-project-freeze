@@ -1,7 +1,6 @@
-# TODO — Blur DS — Project Freeze
+# TODO — Pocket Powerup Racer — Project Freeze
 
 - [ ] Full 60-event / 80-challenge tables (this build uses a milestone-scoped subset).
-- [ ] All 28 GDD circuits; currently 17 hand-authored approximations.
 - [ ] Challenge medal tiers (Bronze/Silver/Gold) as first-class goals.
 - [ ] Fan demands, fan awards chain, cash economy.
 - [ ] Multiplayer party/Wi-Fi modes (Race/Nitro/Clean/Drop).

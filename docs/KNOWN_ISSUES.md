@@ -1,8 +1,5 @@
-# Known Issues — Blur DS — Project Freeze
+# Known Issues — Pocket Powerup Racer — Project Freeze
 
-- Tribute scope is the milestone's documented subset: 21
-  events of the eventual 60, 17 of 28 circuits, 12
-  of 23 vehicles.
 - freeze-era gaps: audio, multiplayer, garage, upgrades, badges, and the full 60/80 event tables.
 - Tracks are hand-authored waypoint approximations, not the
   real track data.

@@ -1,22 +1,14 @@
 # Game Design
 
-## Documented design
+## design
 
-Blur DS is a cartoonish top-down combat racer: grid start,
+Pocket Powerup Racer is a cartoonish top-down combat racer: grid start,
 laps around a closed circuit, pickups grant one of eight
 weapons, health bars absorb hits, wrecked cars spin out,
 positions are scored live, and fans gate progression.
 
-## This milestone's documented scope
+## systems
 
-The project-freeze archive contains only three final documentation snapshots — game overview, technical reference, and recovery/playability — marking the end of the Blur DS documentation trail after the beta.
-
-## Remake systems
-
-- **Track**: waypoint loops smoothed with Catmull-Rom into a
-  dense centerline; cars project to the nearest point for
-  progress, laps, and ranking. Half-width 70 px is the
-  off-road zone (45% speed).
 - **Car physics**: acceleration/brake/reverse, speed-scaled
   steering, off-road drag, nitro multiplier, shock slow
   field, spin-out state.
@@ -37,9 +29,3 @@ The project-freeze archive contains only three final documentation snapshots —
   finishes (300 s safety timeout).
 - **Presentation**: follow camera, HUD (position, lap, time,
   health, inventory, fans), award toasts.
-
-## Invented choices
-
-All geometry, tuning, AI personalities, fan values, and the
-exact event/track selection are original; only documented
-rules and names are preserved.

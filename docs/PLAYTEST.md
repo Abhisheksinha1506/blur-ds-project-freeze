@@ -1,4 +1,4 @@
-# Playtest Notes — Blur DS — Project Freeze
+# Playtest Notes — Pocket Powerup Racer — Project Freeze
 
 ## Verified (headless)
 
@@ -19,7 +19,3 @@ AI driving, and an 18,000-frame stability run.
   mines arm after 0.5 s.
 - Race ends when the player completes the event's laps (or
   after a 300 s timeout); results show position, time, fans.
-
-## Milestone context
-
-The project-freeze archive contains only three final documentation snapshots — game overview, technical reference, and recovery/playability — marking the end of the Blur DS documentation trail after the beta.
