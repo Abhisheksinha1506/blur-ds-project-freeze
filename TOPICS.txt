@@ -3,6 +3,5 @@ browser-game
 kart
 racing
 vehicular-combat
-fan-game
 html5-canvas
 javascript

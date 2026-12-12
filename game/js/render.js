@@ -170,7 +170,7 @@ const RENDER = (() => {
       ctx.fillStyle = '#ffd977'; ctx.font = 'bold 40px monospace';
       ctx.fillText('POCKET POWERUP RACER', vw / 2, vh / 2 - 80);
       ctx.fillStyle = '#9fc'; ctx.font = '16px monospace';
-      ctx.fillText('Unofficial fan game', vw / 2, vh / 2 - 50);
+      ctx.fillText('Race hard. Hit harder.', vw / 2, vh / 2 - 50);
       ctx.fillText('arrows/drive · collect powerups · wreck the field · win fans', vw / 2, vh / 2 - 10);
       ctx.fillText('ENTER — event select', vw / 2, vh / 2 + 40);
     } else if (s.phase === 'events') {
