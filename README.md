@@ -1,5 +1,7 @@
 # Blur DS — Project Freeze
 
+![Concept art: A race frozen mid-corner: the leading car stands sealed in blue ice on a silent snowbound circuit.](docs/concept-art.svg)
+
 A fan-made browser tribute to **Blur DS**, the Nintendo DS
 vehicular-combat kart racer developed by Firebrand Games for
 Bizarre Creations and published by Activision around 2010.
